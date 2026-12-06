@@ -54,29 +54,29 @@ export default function RootLayout({
                 href="/"
                 className="rounded px-2.5 py-1.5 text-slate-300 hover:bg-[#131922] hover:text-white transition-colors"
               >
-                Dossier
+                NJ Dossier
+              </Link>
+              <Link
+                href="/south-jersey"
+                className="rounded border border-emerald-500/35 bg-emerald-500/10 px-2.5 py-1.5 text-emerald-300 hover:border-emerald-400 hover:bg-emerald-500/20 transition-colors"
+              >
+                South Jersey (08081)
               </Link>
               <Link
                 href="/#counties"
-                className="hidden sm:inline-block rounded px-2.5 py-1.5 text-slate-300 hover:bg-[#131922] hover:text-white transition-colors"
+                className="hidden md:inline-block rounded px-2.5 py-1.5 text-slate-300 hover:bg-[#131922] hover:text-white transition-colors"
               >
                 Counties
               </Link>
               <Link
                 href="/#playbook"
-                className="hidden sm:inline-block rounded px-2.5 py-1.5 text-slate-300 hover:bg-[#131922] hover:text-white transition-colors"
+                className="hidden lg:inline-block rounded px-2.5 py-1.5 text-slate-300 hover:bg-[#131922] hover:text-white transition-colors"
               >
                 Playbook
               </Link>
               <Link
-                href="/#sources"
-                className="hidden md:inline-block rounded px-2.5 py-1.5 text-slate-300 hover:bg-[#131922] hover:text-white transition-colors"
-              >
-                Sources
-              </Link>
-              <Link
                 href="/about"
-                className="rounded border border-[#2d384b] bg-[#131922] px-3 py-1.5 text-emerald-400 hover:border-emerald-500/50 hover:bg-emerald-500/10 transition-colors"
+                className="rounded border border-[#2d384b] bg-[#131922] px-3 py-1.5 text-slate-200 hover:border-emerald-500/50 hover:text-emerald-400 transition-colors"
               >
                 About &amp; Sources
               </Link>
@@ -93,6 +93,9 @@ export default function RootLayout({
               — Sourced from U.S. Census ACS, BEA, IRS SOI, SBA, NJEDA &amp; Tax Foundation (2024–2026).
             </div>
             <div className="flex items-center gap-4 font-mono text-xs">
+              <Link href="/south-jersey" className="text-emerald-400 hover:underline">
+                South Jersey (08081)
+              </Link>
               <Link href="/#sources" className="text-slate-400 hover:text-emerald-400 transition-colors">
                 Page Citations
               </Link>

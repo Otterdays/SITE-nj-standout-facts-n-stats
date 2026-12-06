@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import { SOURCES } from "@/data/njData";
+import { SJ_SOURCES } from "@/data/southJerseyData";
 
 export const metadata: Metadata = {
   title: "About & Sources // NJ ALPHA DOSSIER",
@@ -106,6 +107,48 @@ export default function AboutPage() {
               </section>
             );
           })}
+        </div>
+        {/* SOUTH JERSEY & 08081 BIBLIOGRAPHY */}
+        <div className="mt-14 border-t border-[#1e2633] pt-10">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 className="text-2xl font-semibold text-white">
+                South Jersey &amp; ZIP 08081 Sources
+              </h2>
+              <p className="mt-1 text-sm text-slate-400">
+                Hyper-local Census ACS, NJ DCA property tax tables, DRPA/PATCO, NJDOT, and City of Philadelphia sources powering the{" "}
+                <Link href="/south-jersey" className="text-emerald-400 hover:underline">
+                  South Jersey (08081) Dossier
+                </Link>
+                .
+              </p>
+            </div>
+            <span className="font-mono text-xs text-emerald-400">
+              {SJ_SOURCES.length} local sources
+            </span>
+          </div>
+
+          <div className="mt-5 divide-y divide-[#1e2633] rounded-lg border border-[#1e2633] bg-[#0d1117]">
+            {SJ_SOURCES.map((src) => (
+              <a
+                key={src.id}
+                href={src.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between gap-4 px-4 py-3.5 hover:bg-[#131922] transition-colors group"
+              >
+                <div className="min-w-0">
+                  <div className="text-sm font-medium text-slate-200 group-hover:text-emerald-300 transition-colors">
+                    {src.title}
+                  </div>
+                  <div className="mt-0.5 font-mono text-xs text-slate-500">
+                    {src.publisher} • {src.year} • {src.category}
+                  </div>
+                </div>
+                <ExternalLink className="h-4 w-4 shrink-0 text-slate-500 group-hover:text-emerald-400" />
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </div>

@@ -114,6 +114,12 @@ export default function DashboardClient() {
                   Jump to Business Playbook
                 </a>
                 <Link
+                  href="/south-jersey"
+                  className="inline-flex items-center gap-2 rounded border border-emerald-500/40 bg-emerald-500/10 px-4 py-2.5 text-sm font-medium text-emerald-300 hover:bg-emerald-500/20 transition-colors"
+                >
+                  South Jersey / 08081 Brief →
+                </Link>
+                <Link
                   href="/about"
                   className="inline-flex items-center gap-1.5 px-3 py-2.5 font-mono text-xs text-slate-400 hover:text-emerald-400 transition-colors"
                 >
